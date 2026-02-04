@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>LEO_TECHNICAL | Tech Shop</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        /* Header */
+        header {
+            background: #0f172a;
+            color: white;
+            padding: 15px 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+            header h1 {
+                font-size: 24px;
+            }
+
+        nav a {
+            color: white;
+            margin-left: 20px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+            nav a:hover {
+                color: #38bdf8;
+            }
+
+        /* Hero Section */
+        .hero {
+            height: 300px;
+            background: linear-gradient(to right, #0f172a, #1e293b);
+            color: white;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+
+            .hero h2 {
+                font-size: 36px;
+            }
+
+            .hero p {
+                margin-top: 10px;
+                font-size: 18px;
+            }
+
+        /* Products */
+        .products {
+            padding: 40px;
+            text-align: center;
+        }
+
+            .products h2 {
+                margin-bottom: 30px;
+                font-size: 32px;
+            }
+
+        .product-box {
+            display: inline-block;
+            width: 250px;
+            margin: 15px;
+            padding: 15px;
+            border-radius: 10px;
+            box-shadow: 0 0 15px rgba(0,0,0,0.1);
+        }
+
+            .product-box img {
+                width: 100%;
+                height: 180px;
+                object-fit: cover;
+                border-radius: 10px;
+            }
+
+            .product-box h3 {
+                margin: 10px 0;
+            }
+
+            .product-box button {
+                background: #0f172a;
+                color: white;
+                border: none;
+                padding: 10px;
+                width: 100%;
+                border-radius: 5px;
+                cursor: pointer;
+            }
+
+                .product-box button:hover {
+                    background: #38bdf8;
+                }
+
+        /* Footer */
+        footer {
+            background: #0f172a;
+            color: white;
+            padding: 30px;
+            text-align: center;
+        }
+        /* Existing styles remain ... */
+
+        /* WhatsApp Order Button */
+        .order-btn {
+            display: block;
+            background: #25D366; /* WhatsApp green */
+            color: white;
+            padding: 10px 0;
+            text-align: center;
+            border-radius: 5px;
+            font-weight: bold;
+            text-decoration: none;
+            margin-top: 10px;
+            transition: 0.3s;
+        }
+
+            .order-btn:hover {
+                background: #1ebe5d;
+            }
+    </style>
+</head>
+<body>
+
+    <!-- Navigation Bar -->
+    <header>
+        <h1>LEO_TECHNICAL</h1>
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#products">Products</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <h2>Your Trusted Tech Store</h2>
+        <p>Mobile Accessories | Gadgets | Tech Products</p>
+    </section>
+
+    <!-- Products Section -->
+    <section class="products" id="products">
+        <h2>Our Products</h2>
+
+        <!-- iPhone 12 -->
+        <div class="product-box">
+            <img src="data:image/jpeg;base64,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" alt="Product 1">
+            <h3>Iphone 12</h3>
+            <p>Price: Rs. 69,000</p>
+            <a href="https://wa.me/94760524781?text=Hello%20LEO_TECHNICAL%2C%20I%20want%20to%20order%20iPhone%2012" class="order-btn" target="_blank">
+                Order Now
+            </a>
+        </div>
+
+        <!-- Smart Watch -->
+        <div class="product-box">
+            <img src="https://shoppingvelleys.com/wp-content/uploads/2024/04/WhatsApp-Image-2024-04-30-at-12.50.57.jpeg" alt="Product 2" />
+            <h3>Smart Watch</h3>
+            <p>Price: Rs. 7,900</p>
+            <a href="https://wa.me/94760524781?text=Hello%20LEO_TECHNICAL%2C%20I%20want%20to%20order%20Smart%20Watch" class="order-btn" target="_blank">
+                Order Now
+            </a>
+        </div>
+
+        <!-- Power Bank -->
+        <div class="product-box">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQgk6vhHIrROW9YxsZl8xyTtfc82DYjcQjGVw&s" alt="Product 3">
+            <h3>Power Bank</h3>
+            <p>Price: Rs. 3,200</p>
+            <a href="https://wa.me/94760524781?text=Hello%20LEO_TECHNICAL%2C%20I%20want%20to%20order%20Power%20Bank" class="order-btn" target="_blank">
+                Order Now
+            </a>
+        </div>
+
+    </section>
+
+
+    <!-- Contact Section -->
+    <footer id="contact">
+        <h2>Contact Us</h2>
+        <p>WhatsApp: 076 052 4781</p>
+        <p>Email: mkasun756k@gmail.com</p>
+        <p>© 2026 LEO_TECHNICAL</p>
+    </footer>
+
+</body>
+</html>
+z
